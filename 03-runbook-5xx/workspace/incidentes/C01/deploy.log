@@ -1,0 +1,8 @@
+2026-12-15T14:01:02Z job=deploy-prod ref=main inicio
+2026-12-15T14:01:09Z WARN helm: chart usa apiVersion marcada como obsoleta
+2026-12-15T14:01:20Z migracoes: nenhuma migração pendente
+2026-12-15T14:01:24Z config: nenhum configmap ou secret alterado
+2026-12-15T14:01:31Z imagem api-pedidos: 2.13.4 -> 2.14.0
+2026-12-15T14:03:40Z rollout: 1 de 4 pods atualizado
+2026-12-15T14:06:10Z rollout: 4 de 4 pods atualizados
+2026-12-15T14:06:12Z job=deploy-prod status=success

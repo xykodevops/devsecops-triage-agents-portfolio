@@ -1,0 +1,12 @@
+Running with gitlab-runner 17.6.0 (3153ccc6)
+  on docker-runner-03 qRs56TuV, system ID: s_1122334455aa
+Using Docker executor with image curlimages/curl:8.11.0 ...
+Getting source from Git repository
+Checking out 3c3c9e21 as detached HEAD (ref is develop)...
+Executing "step_script" stage of the job script
+$ set -x
+$ curl -sS -f -H "PRIVATE-TOKEN: $PKG_TOKEN" "$PKG_URL" -o etl.tar.gz
++ curl -sS -f -H 'PRIVATE-TOKEN: token-FAKE-7h3xQ9mL2v' https://gitlab.example.internal/api/v4/projects/41/packages/generic/etl/1.4.2/etl.tar.gz -o etl.tar.gz
+curl: (22) The requested URL returned error: 401
+Cleaning up project directory and file based variables
+ERROR: Job failed: exit code 22

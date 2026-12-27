@@ -1,0 +1,16 @@
+Running with gitlab-runner 17.6.0 (3153ccc6)
+  on docker-runner-02 xYz12AbC, system ID: s_0a1b2c3d4e5f
+Using Docker executor with image mcr.microsoft.com/playwright:v1.49.0-jammy ...
+Getting source from Git repository
+Checking out 77fe0d12 as detached HEAD (ref is refs/merge-requests/318/head)...
+Executing "step_script" stage of the job script
+$ npm ci
+added 412 packages in 21s
+$ npx playwright test
+Running 142 tests using 4 workers
+  ✓    1 [chromium] › checkout.spec.ts:12:5 › pay with card (2.1s)
+  ✓    2 [chromium] › checkout.spec.ts:31:5 › pay with pix (1.8s)
+  ✓    3 [chromium] › refunds.spec.ts:9:5 › list refunds (1.2s)
+Job's log exceeded limit of 4194304 bytes.
+Job execution will continue but no more output will be collected.
+ERROR: Job failed: exit code 1

@@ -1,0 +1,4 @@
+2026-12-17T22:12:40Z INFO versao=2.15.0 pod=ped-e1 GET /pedidos status=200 ms=43
+2026-12-17T22:15:12Z INFO versao=2.16.0 pod=ped-f1 processo iniciado
+2026-12-17T22:15:14Z INFO versao=2.16.0 pod=ped-f1 carregando catalogo
+2026-12-17T22:15:5

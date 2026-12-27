@@ -1,0 +1,8 @@
+2026-12-16T09:50:03Z job=deploy-prod ref=main inicio
+2026-12-16T09:50:18Z migracoes: nenhuma migração pendente
+2026-12-16T09:50:21Z config: nenhum configmap ou secret alterado
+2026-12-16T09:50:30Z imagem api-pedidos: 2.14.1 -> 2.14.2
+2026-12-16T09:52:05Z rollout: 1 de 4 pods atualizado
+2026-12-16T09:54:41Z rollout: 4 de 4 pods atualizados
+2026-12-16T09:54:42Z INFO probe /healthz verifica apenas o processo HTTP
+2026-12-16T09:54:43Z job=deploy-prod status=success

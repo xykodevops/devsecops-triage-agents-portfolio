@@ -1,0 +1,7 @@
+START RequestId: 6f1c2a9e-0b7d-4c55-9a21-3e8f1d2c4b6a Version: $LATEST
+[ERROR] 2026-12-11T11:02:17.442Z 6f1c2a9e-0b7d-4c55-9a21-3e8f1d2c4b6a ClientError: An error occurred (ProvisionedThroughputExceededException) when calling the PutItem operation (reached max retries: 9)
+Traceback (most recent call last):
+  File "/var/task/handler.py", line 57, in create_payout
+    table.put_item(Item=item)
+END RequestId: 6f1c2a9e-0b7d-4c55-9a21-3e8f1d2c4b6a
+REPORT RequestId: 6f1c2a9e-0b7d-4c55-9a21-3e8f1d2c4b6a Duration: 2913.40 ms Billed Duration: 2914 ms Memory Size: 256 MB Max Memory Used: 98 MB

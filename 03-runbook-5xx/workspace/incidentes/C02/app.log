@@ -1,0 +1,8 @@
+2026-12-16T09:39:12Z INFO versao=2.14.1 pod=ped-c1 GET /pedidos status=200 ms=44
+2026-12-16T09:41:06Z ERROR versao=2.14.1 pod=ped-c1 conexao com db-pedidos.example.internal porta 5432 falhou: Connection refused
+2026-12-16T09:41:06Z ERROR versao=2.14.1 pod=ped-c1 GET /pedidos status=500 ms=12
+2026-12-16T09:46:30Z ERROR versao=2.14.1 pod=ped-c3 conexao com db-pedidos.example.internal porta 5432 falhou: Connection refused
+2026-12-16T09:47:02Z INFO versao=2.14.1 pod=ped-c3 GET /catalogo status=200 ms=9 origem=cache
+2026-12-16T09:53:17Z ERROR versao=2.14.2 pod=ped-d1 conexao com db-pedidos.example.internal porta 5432 falhou: Connection refused
+2026-12-16T09:53:17Z ERROR versao=2.14.2 pod=ped-d1 GET /pedidos status=500 ms=11
+2026-12-16T09:57:40Z ERROR versao=2.14.2 pod=ped-d4 conexao com db-pedidos.example.internal porta 5432 falhou: Connection refused

@@ -1,0 +1,11 @@
+2026-12-17T22:13:01Z job=deploy-prod ref=main inicio
+2026-12-17T22:13:22Z migracoes: aplicando 0042_remove_coluna_cupom_legado
+2026-12-17T22:13:25Z migracoes: 0042_remove_coluna_cupom_legado aplicada
+2026-12-17T22:13:29Z config: nenhum configmap ou secret alterado
+2026-12-17T22:13:35Z imagem api-pedidos: 2.15.0 -> 2.16.0
+2026-12-17T22:15:10Z rollout: 1 de 4 pods atualizado
+2026-12-17T22:16:02Z evento pod=ped-f1 container encerrado exit code 137 reinicios=1
+2026-12-17T22:17:31Z evento pod=ped-f1 container encerrado exit code 137 reinicios=2
+2026-12-17T22:19:44Z evento pod=ped-f2 container encerrado exit code 137 reinicios=1
+2026-12-17T22:23:10Z ERROR rollout: prazo excedido, 2 de 4 pods atualizados
+2026-12-17T22:23:11Z job=deploy-prod status=failed

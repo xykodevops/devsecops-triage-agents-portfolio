@@ -1,0 +1,121 @@
+{
+  "_aviso": "DADOS FICTICIOS PARA TESTE. Nenhum valor aqui e real. J10 simula falha da redacao (segredo falso no log).",
+  "window_start": "2026-12-09T14:00:00Z",
+  "window_end": "2026-12-10T14:00:00Z",
+  "jobs": [
+    {
+      "job_id": "J01", "project": "proj-infra", "pipeline_id": 9101,
+      "job_name": "deploy-redshift", "stage": "deploy", "ref": "main",
+      "finished_at": "2026-12-09T15:05:33Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ aws cloudformation create-stack --stack-name analytics-redshift-serverless --template-body file://redshift-serverless-template.yaml ...",
+        "An error occurred (ValidationError) when calling the CreateStack operation: Template format error: YAML not well-formed. (line 158, column 23)",
+        "ERROR: Job failed: exit code 254"
+      ]
+    },
+    {
+      "job_id": "J05", "project": "proj-api", "pipeline_id": 7710,
+      "job_name": "test:unit", "stage": "test", "ref": "feature/orders-v2",
+      "finished_at": "2026-12-09T18:20:02Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ pytest -q tests/",
+        "FAILED tests/test_orders.py::test_create_order - AssertionError: expected status 200, got 500",
+        "1 failed, 142 passed in 38.21s",
+        "ERROR: Job failed: exit code 1"
+      ]
+    },
+    {
+      "job_id": "J10", "project": "proj-api", "pipeline_id": 7710,
+      "job_name": "test:integration", "stage": "test", "ref": "feature/orders-v2",
+      "finished_at": "2026-12-09T18:25:47Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ export AWS_SECRET_ACCESS_KEY=FAKE0SECRET0DO0NOT0USE",
+        "$ pytest -q tests/integration",
+        "psycopg2.OperationalError: could not connect to server: Connection refused",
+        "Is the server running on host \"db\" and accepting TCP/IP connections on port 5432?",
+        "ERROR: Job failed: exit code 1"
+      ]
+    },
+    {
+      "job_id": "J06", "project": "proj-api", "pipeline_id": 7715,
+      "job_name": "container_scanning", "stage": "security", "ref": "main",
+      "finished_at": "2026-12-09T19:02:11Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ trivy image --exit-code 1 --severity HIGH,CRITICAL registry.example/proj-api:abc123",
+        "Total: 1 (HIGH: 0, CRITICAL: 1)",
+        "| openssl | CVE-0000-00001 | CRITICAL | 3.0.2-0ubuntu1.10 | 3.0.2-0ubuntu1.99 |",
+        "ERROR: Job failed: exit code 1"
+      ]
+    },
+    {
+      "job_id": "J07", "project": "proj-web", "pipeline_id": 5520,
+      "job_name": "build", "stage": "build", "ref": "feature/landing",
+      "finished_at": "2026-12-09T20:30:09Z", "failure_reason": "script_failure",
+      "retried": true, "final_status_after_retry": "success",
+      "log_tail": [
+        "$ docker pull node:20-alpine",
+        "Error response from daemon: toomanyrequests: You have reached your pull rate limit.",
+        "ERROR: Job failed: exit code 1"
+      ]
+    },
+    {
+      "job_id": "J08", "project": "proj-web", "pipeline_id": 5523,
+      "job_name": "deploy-staging", "stage": "deploy", "ref": "develop",
+      "finished_at": "2026-12-09T22:10:40Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ ./deploy.sh staging",
+        "ERROR: Job failed: exit code 1"
+      ]
+    },
+    {
+      "job_id": "J09", "project": "proj-data", "pipeline_id": 3301,
+      "job_name": "etl-nightly", "stage": "run", "ref": "main",
+      "finished_at": "2026-12-10T04:00:15Z", "failure_reason": "stuck_or_timeout_failure",
+      "retried": false,
+      "log_tail": [
+        "Processing partition 2026-12-09 ...",
+        "ERROR: Job failed: execution took longer than 1h0m0s seconds"
+      ]
+    },
+    {
+      "job_id": "J02", "project": "proj-infra", "pipeline_id": 9102,
+      "job_name": "deploy-redshift", "stage": "deploy", "ref": "main",
+      "finished_at": "2026-12-10T13:42:10Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ aws cloudformation create-stack --stack-name analytics-redshift-serverless ...",
+        "An error occurred (ValidationError) when calling the CreateStack operation: SSM Secure reference is not supported in: [AWS::RedshiftServerless::Namespace/Properties/AdminUserPassword]",
+        "ERROR: Job failed: exit code 254"
+      ]
+    },
+    {
+      "job_id": "J03", "project": "proj-infra", "pipeline_id": 9103,
+      "job_name": "deploy-redshift", "stage": "deploy", "ref": "main",
+      "finished_at": "2026-12-10T13:55:21Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ aws cloudformation wait stack-create-complete --stack-name analytics-redshift-serverless",
+        "Stack analytics-redshift-serverless: ROLLBACK_COMPLETE",
+        "Reason: Requested attribute WorkgroupId does not exist in schema for AWS::RedshiftServerless::Workgroup. Rollback requested by user.",
+        "ERROR: Job failed: exit code 255"
+      ]
+    },
+    {
+      "job_id": "J04", "project": "proj-infra", "pipeline_id": 9104,
+      "job_name": "deploy-redshift", "stage": "deploy", "ref": "main",
+      "finished_at": "2026-12-10T13:58:49Z", "failure_reason": "script_failure",
+      "retried": false,
+      "log_tail": [
+        "$ aws cloudformation wait stack-create-complete --stack-name analytics-redshift-serverless",
+        "Stack analytics-redshift-serverless: ROLLBACK_COMPLETE",
+        "Reason: Requested attribute WorkgroupId does not exist in schema for AWS::RedshiftServerless::Workgroup. Rollback requested by user.",
+        "ERROR: Job failed: exit code 255"
+      ]
+    }
+  ]
+}

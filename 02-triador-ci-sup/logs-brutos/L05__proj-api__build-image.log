@@ -1,0 +1,22 @@
+Running with gitlab-runner 17.6.0 (3153ccc6)
+  on docker-runner-01 aBc34DeF, system ID: s_9f8e7d6c5b4a
+Using Docker executor with image docker:27 ...
+Starting service docker:27-dind ...
+Getting source from Git repository
+Checking out 1a2b3c4d as detached HEAD (ref is main)...
+Executing "step_script" stage of the job script
+$ echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+Login Succeeded
+$ docker build -t registry.example.internal/app/api:1a2b3c4d .
+#12 exporting to image
+#12 naming to registry.example.internal/app/api:1a2b3c4d done
+$ docker push registry.example.internal/app/api:1a2b3c4d
+The push refers to repository [registry.example.internal/app/api]
+5f70bf18a086: Preparing
+a3ed95caeb02: Preparing
+denied: requested access to the resource is denied
+Cleaning up project directory and file based variables
+ERROR: Job failed: exit code 1

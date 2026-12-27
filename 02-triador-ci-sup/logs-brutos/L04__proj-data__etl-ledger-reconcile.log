@@ -1,0 +1,11 @@
+Running with gitlab-runner 17.6.0 (3153ccc6)
+  on docker-runner-03 qRs56TuV, system ID: s_1122334455aa
+Using Docker executor with image python:3.12-slim ...
+Getting source from Git repository
+Checking out 91ab3c7e as detached HEAD (ref is main)...
+Executing "step_script" stage of the job script
+$ python -m etl.reconcile --date 2026-12-10
+2026-12-11 08:41:02 INFO loading ledger partitions: 31
+2026-12-11 08:41:39 INFO loaded 4812330 rows
+2026-12-11 08:41:40 INFO joining payouts x ledger
+ERROR: Job failed: exit code 137

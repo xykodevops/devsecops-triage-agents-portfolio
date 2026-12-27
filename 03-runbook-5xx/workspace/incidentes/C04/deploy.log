@@ -1,0 +1,7 @@
+2026-12-18T17:21:04Z job=deploy-prod ref=main inicio
+2026-12-18T17:21:19Z migracoes: nenhuma migração pendente
+2026-12-18T17:21:23Z config: secret api-pedidos-pagamentos alterado, revisao 7 -> 8
+2026-12-18T17:21:30Z imagem api-pedidos: 2.16.1 -> 2.16.2
+2026-12-18T17:23:48Z rollout: 1 de 4 pods atualizado
+2026-12-18T17:26:15Z rollout: 4 de 4 pods atualizados
+2026-12-18T17:26:16Z job=deploy-prod status=success

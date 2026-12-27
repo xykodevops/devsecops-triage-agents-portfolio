@@ -1,0 +1,9 @@
+2026-12-15T14:02:11Z INFO versao=2.13.4 pod=ped-a1 POST /checkout status=200 ms=118
+2026-12-15T14:04:07Z INFO versao=2.13.4 pod=ped-a2 POST /checkout status=200 ms=121
+2026-12-15T14:04:09Z ERROR versao=2.14.0 pod=ped-b1 POST /checkout status=500 ms=34
+2026-12-15T14:04:09Z ERROR versao=2.14.0 pod=ped-b1 KeyError: 'desconto' em checkout.py linha 88, funcao calcular_total
+2026-12-15T14:04:15Z INFO versao=2.14.0 pod=ped-b1 GET /pedidos status=200 ms=41
+2026-12-15T14:05:22Z INFO versao=2.13.4 pod=ped-a2 POST /checkout status=200 ms=117
+2026-12-15T14:07:03Z ERROR versao=2.14.0 pod=ped-b3 POST /checkout status=500 ms=31
+2026-12-15T14:07:03Z ERROR versao=2.14.0 pod=ped-b3 KeyError: 'desconto' em checkout.py linha 88, funcao calcular_total
+2026-12-15T14:09:48Z INFO versao=2.14.0 pod=ped-b2 GET /pedidos status=200 ms=39

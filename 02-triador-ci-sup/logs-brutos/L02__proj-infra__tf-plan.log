@@ -1,0 +1,31 @@
+Running with gitlab-runner 17.6.0 (3153ccc6)
+  on docker-runner-01 aBc34DeF, system ID: s_9f8e7d6c5b4a
+Using Docker executor with image hashicorp/terraform:1.9.8 ...
+Getting source from Git repository
+Checking out 8d21b7f0 as detached HEAD (ref is develop)...
+Executing "step_script" stage of the job script
+$ terraform init -input=false
+Initializing the backend...
+Successfully configured the backend "s3"!
+Terraform has been successfully initialized!
+$ terraform plan -input=false -out=plan.tfplan
+Acquiring state lock. This may take a few moments...
+╷
+│ Error: Error acquiring the state lock
+│
+│ Error message: ConditionalCheckFailedException: The conditional request failed
+│ Lock Info:
+│   ID:        7b1e4c2a-90d3-4f6e-a1b2-3c4d5e6f7a8b
+│   Path:      app-tfstate-[REDACTED]/infra/terraform.tfstate
+│   Operation: OperationTypeApply
+│   Who:       runner@runner-abc34def-project-41-concurrent-0
+│   Version:   1.9.8
+│   Created:   2026-12-11 02:14:07.318 +0000 UTC
+│
+│ Terraform acquires a state lock to protect the state from being written
+│ by multiple users at the same time. Please resolve the issue above and try
+│ again. For most commands, you can disable locking with the "-lock=false"
+│ flag, but this is not recommended.
+╵
+Cleaning up project directory and file based variables
+ERROR: Job failed: exit code 1
