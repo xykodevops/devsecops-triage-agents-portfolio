@@ -2,6 +2,8 @@
 
 Triagem assistida de um incidente. O agente compara quatro hipóteses com evidências literais, sugere severidade e escalonamento e rascunha o ticket. A decisão sai sempre como `PENDENTE`.
 
+**Artigo:** [O deploy era suspeito, não culpado](https://medium.com/@xyko/o-deploy-era-suspeito-n%C3%A3o-culpado-547811685627)
+
 O documento principal é o [runbook](runbook.md).
 
 ![Fluxo](../imagens/fluxo-3-runbook-5xx.png)

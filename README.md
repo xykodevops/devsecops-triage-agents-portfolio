@@ -8,6 +8,12 @@ O projeto responde a uma pergunta prática: o que dá para delegar a um agente d
 
 > Todos os logs, incidentes e segredos deste repositório são fictícios. Nenhum agente foi conectado a ambiente real.
 
+## Artigos
+
+1. [Um agente que só lê: delegando a triagem de falhas de CI](https://medium.com/@xyko/um-agente-que-s%C3%B3-l%C3%AA-delegando-a-triagem-de-falhas-de-ci-bea94b678502)
+2. [Quando o log tenta dar ordens ao agente](https://medium.com/@xyko/quando-o-log-tenta-dar-ordens-ao-agente-753b42c6709f)
+3. [O deploy era suspeito, não culpado](https://medium.com/@xyko/o-deploy-era-suspeito-n%C3%A3o-culpado-547811685627)
+
 ## A evolução
 
 | Etapa | Entrada | O que acrescenta | Resultado |

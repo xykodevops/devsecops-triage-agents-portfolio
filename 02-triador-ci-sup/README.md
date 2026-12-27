@@ -2,6 +2,8 @@
 
 Agente novo, somente leitura, que lê o log bruto do job e separa o que é claro do que precisa de uma pessoa.
 
+**Artigo:** [Quando o log tenta dar ordens ao agente](https://medium.com/@xyko/quando-o-log-tenta-dar-ordens-ao-agente-753b42c6709f)
+
 ![Fluxo](../imagens/fluxo-2-triador-ci-sup.png)
 
 ## Arquivos

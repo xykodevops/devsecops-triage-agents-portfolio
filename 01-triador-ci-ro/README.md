@@ -2,6 +2,8 @@
 
 Agente somente leitura que resume falhas de jobs GitLab CI a partir de um arquivo JSON, agrupa as repetidas e sugere prioridade.
 
+**Artigo:** [Um agente que só lê: delegando a triagem de falhas de CI](https://medium.com/@xyko/um-agente-que-s%C3%B3-l%C3%AA-delegando-a-triagem-de-falhas-de-ci-bea94b678502)
+
 ![Fluxo](../imagens/fluxo-1-triador-ci-ro.png)
 
 ## Arquivos
